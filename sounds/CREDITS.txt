@@ -1,0 +1,70 @@
+Monster sounds - credits
+========================
+All monster sounds are made from recordings released under CC0 1.0 (public domain):
+no permission or attribution is legally required, but credit is given anyway.
+
+Source collection: "CC0-Public-Domain-Sounds" by lavenderdotpet
+https://github.com/lavenderdotpet/CC0-Public-Domain-Sounds
+
+monster_breathing.ogg  - "80 CC0 creature SFX" (breath, snore) and "80 CC0 creature SFX 2" (snore_02)
+monster_moan.ogg       - "beast_or_animal" (Voice 3)
+monster_growl.ogg      - "beast_or_animal" (Growl)
+monster_shriek.ogg     - "80 CC0 creature SFX" (scream_02, Growl) and "80 CC0 creature SFX 2" (monster_17)
+monster_step.ogg       - "80 CC0 creature SFX 2" (stomp_01) and "25 CC0 mud SFX" (mud_08)
+monster_drag.ogg       - "25 CC0 mud SFX" (mud_02) and "100 CC0 wood/metal SFX" (keys_01, keys_03)
+monster_kill_scream.wav  - "80 CC0 creature SFX" (scream_02), "80 CC0 RPG SFX" (creature_roar_03),
+                           BB "Retail Therapy" pack (Monster Noise 8), Warfork (players/male/death),
+                           "80 CC0 creature SFX 2" (stomp_01), "25 CC0 mud SFX" (mud_04)
+monster_cross_scream.wav - "80 CC0 creature SFX" (scream_01, scream_02), "80 CC0 RPG SFX" (creature_hurt_01, creature_hurt_02),
+                           "80 CC0 creature SFX 2" (stomp_01)
+player_breath_near.wav, player_breath_hiding.wav, player_breath_very_near.wav
+                         - re-synthesised from the tone and shape of BB "2HTC Samples Vol 4" (Heavy Breathing)
+
+door_bash1.wav, door_bash2.wav, door_break.wav, door_slam.wav, door_creak.wav
+                         - "100 CC0 wood/metal SFX" (wood_hit, wood_slam, wood_cracking, wood_breaking, wood_falling,
+                           wood_close, door_open, wood_squeak), "75 CC0 breaking/falling/hit SFX" (bfh1_breaking_03),
+                           "80 CC0 creature SFX" (grunt_02) and "80 CC0 creature SFX 2" (stomp_01)
+
+glass_shatter.wav, glass_clink.wav, glass_crunch.wav
+                         - "75 CC0 breaking/falling/hit SFX" (bfh1_glass_breaking, bfh1_glass_falling) and "100 CC0 SFX 2" (glass)
+prop_bump.wav, prop_scrape.wav, prop_fall_light.wav, prop_fall_heavy.wav
+                         - "100 CC0 wood/metal SFX" (wood_hit, wood_close, wood_falling, wood_squeak) and "80 CC0 creature SFX 2" (stomp_01)
+metal_fall.wav           - "75 CC0 breaking/falling/hit SFX" (bfh1_metal_falling_02) and "100 CC0 wood/metal SFX" (metal_hit_03)
+prowl_warning.wav        - "80 CC0 creature SFX" (howl) and "beast_or_animal" (Growl), far away and echoing
+
+amb_oubliette.ogg, amb_catacombs.ogg, amb_undercroft.ogg, amb_keep.ogg
+                         - "100 CC0 SFX 2" (loop_ambient, loop_water), "30 CC0 SFX loops" (ambient_01), "80 CC0 RPG SFX"
+                           (chain), "100 CC0 SFX" (bell_01), BB "2HTC Samples Vol 4" (Windy Outro, Murky Waters,
+                           Desolate Water, Creaky, Vocal Mist) and "Vol 4 Addendum" (Vocal Grains); drips synthesised
+bones_1-3.wav            - "100 CC0 wood/metal SFX" (wood_cracking, wood_hit), "75 CC0 breaking/falling/hit SFX" (glass_falling)
+wade_1-4.wav             - "40 CC0 water/splash/slime SFX" (splash_01/05/09/13)
+torches_out.wav          - BB "2HTC Samples Vol 4" (Snow Day - Windy)
+whisper_1-2.wav          - BB "2HTC Samples Vol 4" (Vocal Mist) and "Vol 4 Addendum" (Vocal Grains)
+stinger.wav              - "80 CC0 creature SFX" (scream_02, reversed) and "80 CC0 creature SFX 2" (stomp_01)
+knocks.wav               - "100 CC0 wood/metal SFX" (wood_hit_02)
+
+Processing for Darken Dungeon: pitched down, layered, pitch-warped, saturated, and given a stone-hall reverb.
+Warfork's sounds are part of the same CC0 collection (warfork-cc0).
+All other sounds in the game are synthesised in code (game/audio.py).
+
+kill_crunch.wav: built from creature_roar_03, stomp, wood_breaking / wood_cracking and mud_04 / mud_08
+  (lavenderdotpet/CC0-Public-Domain-Sounds, CC0), layered and processed.
+monster_cross_scream.wav (v3, "searing"): built from creature_roar_03, howl, Growl and bell_01
+  (lavenderdotpet/CC0-Public-Domain-Sounds, CC0), layered and processed.
+
+door_open_1/2.wav, door_close_1/2.wav, drawer_open_1/2.wav, drawer_close_1/2.wav,
+wardrobe_in.wav, wardrobe_out.wav, wardrobe_creak.wav, bed_in.wav, bed_out.wav
+                         - "100 CC0 SFX" (door_01, door_02, door_open, door_close_03, door_close_04, wooded_box_open,
+                           wooden_03), "100 CC0 wood/metal SFX" (wood_squeak_01/02, wood_close_01/02, wood_misc_06/07),
+                           "80 CC0 RPG SFX" (item_wood_01), BB "Retail Therapy" pack (Course Fabric 1, 2, 3, 5);
+                           all CC0 from lavenderdotpet/CC0-Public-Domain-Sounds, layered with a small stone-room reverb.
+
+chandelier_creak.wav, chandelier_crash.wav
+                         - "100 CC0 SFX 2" (chain_01, chain_02, glass_05), "100 CC0 wood/metal SFX" (metal_falling_01/02,
+                           metal_slam_01, metal_hit_03, metal_spring_01, wood_squeak_01), "75 CC0 breaking/falling/hit SFX"
+                           (bfh1_glass_breaking_01/03/05, bfh1_metal_falling_01); CC0, layered with a stone-hall reverb.
+
+lighter_open.wav, lighter_strike.wav, lighter_close.wav, lantern_light.wav, lantern_off.wav
+                         - BB "Retail Therapy" pack (Metal Lid 1, 5, 6), "80 CC0 RPG SFX" (spell_fire_01/02/04),
+                           "100 CC0 SFX" (switch_01/02); CC0 from lavenderdotpet/CC0-Public-Domain-Sounds, pitched,
+                           filtered and layered.
